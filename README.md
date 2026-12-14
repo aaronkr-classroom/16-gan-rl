@@ -1,6 +1,6 @@
-# 15-RNN
+# 16-GAN-RL
 
-IPYNB notebooks for UT Data Science (14주차)
+IPYNB notebooks for UT Data Science (15주차)
 
-- 15장) RNN과 CNN을 사용한 시퀀스 처리
-- 16장) RNN과 어텐션을 사용한 자연어 처리
+- 17장) 오토인코더, GAN 그리고 확산 모델
+- 18장) 강화학습
